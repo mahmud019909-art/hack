@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "blockforge",
+  "version": "${version}",
+  "name": "BlockForge Client",
+  "description": "Modular 1.21.11 Fabric utility architecture with EventBus, JSON ConfigManager, and 3D ClickGUI.",
+  "authors": ["BlockForge Dev"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.blockforge.client.BlockForgeClient"
+    ]
+  },
+  "mixins": [
+    "blockforge.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

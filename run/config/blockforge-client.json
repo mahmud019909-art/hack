@@ -1,0 +1,151 @@
+{
+  "formatVersion": 1,
+  "clientName": "BlockForge",
+  "themeId": "obsidian-indigo",
+  "panels": {
+    "Combat": {
+      "x": 24,
+      "y": 24,
+      "collapsed": false
+    },
+    "Movement": {
+      "x": 304,
+      "y": 24,
+      "collapsed": false
+    },
+    "Render": {
+      "x": 584,
+      "y": 24,
+      "collapsed": false
+    },
+    "Utility": {
+      "x": 864,
+      "y": 24,
+      "collapsed": false
+    }
+  },
+  "modules": {
+    "AutoClicker": {
+      "enabled": false,
+      "keybind": "R",
+      "settings": {
+        "cps": 20,
+        "randomize": true,
+        "weaponOnly": true,
+        "breakBlocks": true
+      }
+    },
+    "AimAssist": {
+      "enabled": true,
+      "keybind": "G",
+      "settings": {
+        "smoothness": 0.35,
+        "fov": 75,
+        "range": 4.2,
+        "priority": "Crosshair"
+      }
+    },
+    "Reach": {
+      "enabled": false,
+      "keybind": "NONE",
+      "settings": {
+        "distance": 3.4,
+        "hitboxExpand": 0.08,
+        "throughWalls": false
+      }
+    },
+    "AutoSprint": {
+      "enabled": true,
+      "keybind": "V",
+      "settings": {
+        "mode": "Legit",
+        "keepSprint": true
+      }
+    },
+    "Speed": {
+      "enabled": false,
+      "keybind": "X",
+      "settings": {
+        "mode": "Strafe",
+        "multiplier": 1.45,
+        "autoJump": true
+      }
+    },
+    "Fly": {
+      "enabled": true,
+      "keybind": "F",
+      "settings": {
+        "mode": "Vanilla",
+        "flightSpeed": 1.2,
+        "antiKick": true
+      }
+    },
+    "Friction": {
+      "enabled": false,
+      "keybind": "NONE",
+      "settings": {
+        "groundFriction": 0.6,
+        "airDrag": 0.91,
+        "noWebSlow": true
+      }
+    },
+    "Fullbright": {
+      "enabled": true,
+      "keybind": "B",
+      "settings": {
+        "mode": "Gamma",
+        "gamma": 12
+      }
+    },
+    "ESP": {
+      "enabled": true,
+      "keybind": "Y",
+      "settings": {
+        "style": "Box3D",
+        "players": true,
+        "hostile": true,
+        "tracers": false,
+        "lineWidth": 1.5
+      }
+    },
+    "HUD": {
+      "enabled": true,
+      "keybind": "H",
+      "settings": {
+        "arrayList": true,
+        "cpsCounter": true,
+        "coordinates": true,
+        "sortMode": "Length"
+      }
+    },
+    "FastPlace": {
+      "enabled": false,
+      "keybind": "P",
+      "settings": {
+        "delay": 0,
+        "blocksOnly": true,
+        "projectiles": false
+      }
+    },
+    "AutoTool": {
+      "enabled": true,
+      "keybind": "T",
+      "settings": {
+        "switchBack": true,
+        "preferSilk": true,
+        "weaponOnHit": false
+      }
+    },
+    "InventoryManager": {
+      "enabled": false,
+      "keybind": "I",
+      "settings": {
+        "autoArmor": true,
+        "dropTrash": true,
+        "delayMs": 90,
+        "swordSlot": 1,
+        "pickSlot": 2
+      }
+    }
+  }
+}
